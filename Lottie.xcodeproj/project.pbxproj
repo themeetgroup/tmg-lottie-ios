@@ -669,7 +669,7 @@
 		25D543702230787900ED90FA /* CompatibleAnimationKeypath.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompatibleAnimationKeypath.swift; sourceTree = "<group>"; };
 		4866744022249C4E00258C00 /* TextAnimatorNode.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TextAnimatorNode.swift; sourceTree = "<group>"; };
 		486E8395220A3038007CD915 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		486E83B2220A317C007CD915 /* Lottie.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Lottie.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		486E83B2220A317C007CD915 /* TMGLottie.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = TMGLottie.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		486E84E2220A357D007CD915 /* Lottie.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Lottie.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		486E8567220A3605007CD915 /* Lottie.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Lottie.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		486E85F3220A36F6007CD915 /* libLottie.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libLottie.a; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -875,7 +875,7 @@
 		486E8392220A3038007CD915 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				486E83B2220A317C007CD915 /* Lottie.framework */,
+				486E83B2220A317C007CD915 /* TMGLottie.framework */,
 				486E84E2220A357D007CD915 /* Lottie.framework */,
 				486E8567220A3605007CD915 /* Lottie.framework */,
 				486E85F3220A36F6007CD915 /* libLottie.a */,
@@ -1428,7 +1428,7 @@
 			);
 			name = Lottie_iOS;
 			productName = Lottie_iOS;
-			productReference = 486E83B2220A317C007CD915 /* Lottie.framework */;
+			productReference = 486E83B2220A317C007CD915 /* TMGLottie.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 		486E84E1220A357D007CD915 /* Lottie_tvOS */ = {
@@ -2399,7 +2399,7 @@
 					"@loader_path/Frameworks",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "com.airbnb.Lottie-iOS";
-				PRODUCT_NAME = Lottie;
+				PRODUCT_NAME = TMGLottie;
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SKIP_INSTALL = YES;
 				SWIFT_VERSION = 5.0;
@@ -2427,7 +2427,7 @@
 					"@loader_path/Frameworks",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "com.airbnb.Lottie-iOS";
-				PRODUCT_NAME = Lottie;
+				PRODUCT_NAME = TMGLottie;
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SKIP_INSTALL = YES;
 				SWIFT_VERSION = 5.0;
